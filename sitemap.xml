@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://blog.dtx-qwq.xyz/Product/index.html</loc>
+    
+    <lastmod>2026-12-20</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.dtx-qwq.xyz/tags/index.html</loc>
     
     <lastmod>2026-11-08</lastmod>
@@ -176,6 +185,15 @@
     <loc>https://blog.dtx-qwq.xyz/2023/11/12/FULLWP/CTFFULL/</loc>
     
     <lastmod>2026-11-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.dtx-qwq.xyz/OnHandControl/OnHandControl.html</loc>
+    
+    <lastmod>2025-12-01</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
