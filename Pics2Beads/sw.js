@@ -1,4 +1,4 @@
-const version = 'b67a14fe6d435a4d40abd91a77ae3d8416e06e86310b91a50c5e956de6e801f7'
+const version = 'e4e53e9c9d4769288aee383c34f1523be45eade9cd148772a154395e50e4f787'
 const assets = [
   [
     "assets/MARD-LICENSE-C8jQq0gi.txt",
@@ -9,32 +9,48 @@ const assets = [
     "sha256-u4M3QwMgWhryPRQf45/f93MzmFKz2UOqvAK7ObZx/8c="
   ],
   [
-    "assets/html2canvas-mFTlkPxM.js",
-    "sha256-TTVBMc8l7Oz8MNy1NZTH7HqoxxFPFuB1ASKWSV8C5F8="
+    "assets/home-BcRXPTIr.js",
+    "sha256-/o0PBfg3mXsdYdt38zDEt+ZbGPmEiykABGB5APLOwQw="
   ],
   [
-    "assets/index-BIc_Tsn6.css",
-    "sha256-QJAPzTbo1uXRNNkwfZ6nDDppIck7XmOyq6nxCNSI4GU="
+    "assets/home-JEmP0hLR.css",
+    "sha256-Ft6nEWPn+UYkRchjIk8cUGBP3T0Vu1lftgwAt9MtDws="
   ],
   [
-    "assets/index-Coq0i9Jr.js",
-    "sha256-nJ8O8p5ur5udO9Frt7dlA/2Cn5jhdCKs6cKperW55g0="
+    "assets/html2canvas-Dxq8RYcP.js",
+    "sha256-qwdMLfE4/JZlbsVaBN/eU8JVJrG3Ur23M5s8ceACfJE="
   ],
   [
-    "assets/index.es-CMZJxEpB.js",
-    "sha256-bLXJIXrsKbzN0vEoBAePsJFRP3QA9wGc0DiZkoPc4To="
+    "assets/index-Cpyzq11e.css",
+    "sha256-x3+rv9L+YNneZDq+dGd57ndYor3TOt8++2V6msynlYM="
   ],
   [
-    "assets/native-CsrpjMRW.js",
-    "sha256-MojIS90ip8b/meqrqHKXME/bk2gbyfqFD5JS3KXsLW0="
+    "assets/index-CuTn_tGa.js",
+    "sha256-qrODP22Lu40xVyGs8bXmgr5gJRVGLCWSdwY0pxnIlvo="
   ],
   [
-    "assets/patternPdf-BPoQ5CU7.js",
-    "sha256-/47CxI3QQjzYTLNKFJDBYLieo3UxWTVJbXvrLuu9r1M="
+    "assets/index.es-BcX4yb1d.js",
+    "sha256-GJU4HWMjDj+oO/w8NPDVjfzHz8rT5+lh8husLcjfVhY="
+  ],
+  [
+    "assets/native-yxKUE7xr.js",
+    "sha256-vK7TdsGx8HWLyIF3DwCzyQEyxEvUnBCET/i+dSIKPSk="
+  ],
+  [
+    "assets/patternPdf-Bk4zf84i.js",
+    "sha256-x6Goq01KvF/numIthCvf9VlhiBReP2pjsuetTViw57s="
   ],
   [
     "assets/purify.es-B_dfWLHp.js",
     "sha256-JfT/zzlPPJ2krMxgWEmmi+AuQVmbCgLBuhuIxg1EIo8="
+  ],
+  [
+    "assets/style-BTJ9VWRA.js",
+    "sha256-/DlOzhb5GRFt9Yie4MZP98FmuemxyaU1icfU1nEdpAI="
+  ],
+  [
+    "assets/style-Cb5XeOEW.css",
+    "sha256-KyARY/WkMEYda1U04FZqSIJW5Mu52U92lna38dFf7Kc="
   ],
   [
     "beads-192.png",
@@ -61,8 +77,12 @@ const assets = [
     "sha256-aFt6TcWPvhQ8hoiiq2HyHnSC867AV5tiMhNvlt7DBrI="
   ],
   [
+    "home.html",
+    "sha256-Iu/actnIltgQmBZEDS0ZjNxQWDLxMkZImzlrJkhVfqk="
+  ],
+  [
     "index.html",
-    "sha256-FWTozqdOnGoYncaX994hbpniGFWGbHnsQQHp7i8hNvQ="
+    "sha256-jEVShvxjQo+ElFvOGbhehy9VAR6NzBALUHYrbKmXalE="
   ],
   [
     "manifest.webmanifest",
