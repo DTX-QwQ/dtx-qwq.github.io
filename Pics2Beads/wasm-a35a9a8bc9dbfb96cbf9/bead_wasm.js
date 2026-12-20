@@ -169,42 +169,42 @@ function __wbg_get_imports() {
         __wbg___wbindgen_throw_4c88d8bf264fd984: function(arg0, arg1) {
             throw new Error(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_availableIndices_54405a7b37fd6973: function(arg0, arg1) {
+        __wbg_availableIndices_f362353cd64d1951: function(arg0, arg1) {
             const ret = arg1.availableIndices;
             var ptr1 = isLikeNone(ret) ? 0 : passArray32ToWasm0(ret, wasm.__wbindgen_malloc);
             var len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32((arg0 >>> 0) + 4 * 1, len1, true);
             getDataViewMemory0().setInt32((arg0 >>> 0) + 4 * 0, ptr1, true);
         },
-        __wbg_cleanup_2d27d1ec098587f3: function(arg0) {
+        __wbg_cleanup_37159fc5951d81b4: function(arg0) {
             const ret = arg0.cleanup;
             return ret;
         },
-        __wbg_dither_dae263af3e328c5f: function(arg0) {
+        __wbg_dither_64d23eae4b86828c: function(arg0) {
             const ret = arg0.dither;
             return ret;
         },
-        __wbg_edgeEnhancement_bb244fa3015d1a5e: function(arg0) {
+        __wbg_edgeEnhancement_cb6022e768f4614c: function(arg0) {
             const ret = arg0.edgeEnhancement;
             return ret;
         },
-        __wbg_fixSpurs_357ab391dd4bed72: function(arg0) {
+        __wbg_fixSpurs_7e94b14d4effe9fb: function(arg0) {
             const ret = arg0.fixSpurs;
             return ret;
         },
-        __wbg_maxColors_2353e30616edbdc8: function(arg0) {
+        __wbg_maxColors_4fbd9d837b747ca5: function(arg0) {
             const ret = arg0.maxColors;
             return ret;
         },
-        __wbg_mergeRadius_7a42e98c015e8397: function(arg0) {
+        __wbg_mergeRadius_ca94e8d8d9075e86: function(arg0) {
             const ret = arg0.mergeRadius;
             return ret;
         },
-        __wbg_mode_b77ef0f1125aa768: function(arg0) {
+        __wbg_mode_75b5f5a6ecb6b7d8: function(arg0) {
             const ret = arg0.mode;
             return ret;
         },
-        __wbg_protectLines_09a4a5a7eca2d9de: function(arg0) {
+        __wbg_protectLines_cd60f6721c1d246d: function(arg0) {
             const ret = arg0.protectLines;
             return ret;
         },
