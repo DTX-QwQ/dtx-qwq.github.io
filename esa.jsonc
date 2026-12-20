@@ -1,0 +1,12 @@
+{
+  "name": "blog",
+  "entry": "./_worker.js",
+  "installCommand": "",
+  "buildCommand": "",
+  "assets": {
+    "directory": "./"
+  },
+  "edgeFunctionFirst": [
+    "/Pics2Beads/index.html"
+  ]
+}

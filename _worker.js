@@ -6,7 +6,7 @@ export default {
     if (url.pathname === "/Pics2Beads/index.html" &&
         (request.method === "GET" || request.method === "HEAD")) {
       url.pathname = "/Pics2Beads/";
-      return env.ASSETS.fetch(new Request(url.href, request));
+      return env.Assets.fetch(new Request(url.href, request));
     }
 
     if (url.pathname === "/baidu_verify_codeva-XOZon1D0Q8.html") {
@@ -19,7 +19,7 @@ export default {
       });
     }
 
-    const response = await env.ASSETS.fetch(request);
+    const response = await env.Assets.fetch(request, { redirect: "manual" });
     // Giscus loads the theme stylesheet from its cross-origin iframe.
     if (/^\/css\/giscus\/(light|dark|dim)\.css$/.test(url.pathname)) {
       const themed = new Response(response.body, response);
