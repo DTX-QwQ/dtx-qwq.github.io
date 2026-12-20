@@ -7,6 +7,10 @@
     "directory": "./"
   },
   "edgeFunctionFirst": [
-    "/Pics2Beads/index.html"
+    "/Pics2Beads/index.html",
+    "/baidu_verify_codeva-XOZon1D0Q8.html",
+    "/css/giscus/light.css",
+    "/css/giscus/dark.css",
+    "/css/giscus/dim.css"
   ]
 }
