@@ -6,6 +6,8 @@ export interface ConversionSettings {
     mergeRadius: number;
     protectLines: boolean;
     edgeEnhancement?: boolean;
+    rotSpriteContour?: boolean;
+    rotSpritePoints?: boolean;
     fixSpurs?: boolean;
     dither: boolean;
     cleanup: boolean;
