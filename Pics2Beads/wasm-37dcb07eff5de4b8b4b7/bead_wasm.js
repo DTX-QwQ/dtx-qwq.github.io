@@ -169,50 +169,50 @@ function __wbg_get_imports() {
         __wbg___wbindgen_throw_4c88d8bf264fd984: function(arg0, arg1) {
             throw new Error(getStringFromWasm0(arg0, arg1));
         },
-        __wbg_availableIndices_b071be067e9936c1: function(arg0, arg1) {
+        __wbg_availableIndices_71f648060ad807d1: function(arg0, arg1) {
             const ret = arg1.availableIndices;
             var ptr1 = isLikeNone(ret) ? 0 : passArray32ToWasm0(ret, wasm.__wbindgen_malloc);
             var len1 = WASM_VECTOR_LEN;
             getDataViewMemory0().setInt32((arg0 >>> 0) + 4 * 1, len1, true);
             getDataViewMemory0().setInt32((arg0 >>> 0) + 4 * 0, ptr1, true);
         },
-        __wbg_cleanup_03c730a58f5e846b: function(arg0) {
+        __wbg_cleanup_88119d8fc577f83f: function(arg0) {
             const ret = arg0.cleanup;
             return ret;
         },
-        __wbg_dither_0af5692e3b0e7b4b: function(arg0) {
+        __wbg_dither_a4fe8eeaf47cc205: function(arg0) {
             const ret = arg0.dither;
             return ret;
         },
-        __wbg_edgeEnhancement_0c20a6fed00901cf: function(arg0) {
+        __wbg_edgeEnhancement_2d6d5db8a0e4071b: function(arg0) {
             const ret = arg0.edgeEnhancement;
             return ret;
         },
-        __wbg_fixSpurs_b4e616b0135293c5: function(arg0) {
+        __wbg_fixSpurs_fe086d0320ef7b6d: function(arg0) {
             const ret = arg0.fixSpurs;
             return ret;
         },
-        __wbg_maxColors_75bbed69549aefc2: function(arg0) {
+        __wbg_maxColors_e6a46d0b98ed7863: function(arg0) {
             const ret = arg0.maxColors;
             return ret;
         },
-        __wbg_mergeRadius_07164897a454f2ec: function(arg0) {
+        __wbg_mergeRadius_dbd59c79aa058b93: function(arg0) {
             const ret = arg0.mergeRadius;
             return ret;
         },
-        __wbg_mode_e2e659b20aba24d0: function(arg0) {
+        __wbg_mode_8f72b3cda50ce614: function(arg0) {
             const ret = arg0.mode;
             return ret;
         },
-        __wbg_protectLines_5955ebe93344d0e1: function(arg0) {
+        __wbg_protectLines_0ed74549294795a7: function(arg0) {
             const ret = arg0.protectLines;
             return ret;
         },
-        __wbg_rotSpriteContour_9164c65cb8073be9: function(arg0) {
+        __wbg_rotSpriteContour_4cbb2eec0e8f0523: function(arg0) {
             const ret = arg0.rotSpriteContour;
             return ret;
         },
-        __wbg_rotSpritePoints_0505b780d2e9be6a: function(arg0) {
+        __wbg_rotSpritePoints_a7fd5ba2548f06e4: function(arg0) {
             const ret = arg0.rotSpritePoints;
             return ret;
         },
